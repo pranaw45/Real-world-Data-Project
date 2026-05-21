@@ -1,0 +1,6 @@
+EDA Insight reports
+===================
+Rows: 283726
+Columns: 31
+Missing values handled
+Duplicates removed!Model Accuracy:0.9991012582384662
